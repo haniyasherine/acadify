@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  color: #3e5f98;
+
+}
+
+span {
+    font-size: 56px;
+    color: #3e5f98;
+    cursor: pointer;
+    
+}
+.header {
+  background: #3e5f98;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 60px;
+  height: 80px;
+}
+.logo {
+    width: 380px;
+    height: 300px;
+    margin-left: -130px;
+    margin-top: -110px;
+}
+
+.logo span {
+  color: #3e5f98;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  position: relative;
+  top: 36px;
+}
+.container{
+    width:90%;
+    margin:auto;
+    margin-top:30px;
+}
+h1{
+    font-size: 35px;
+    margin-bottom: 28px;
+    margin-left: 12px;
+}
+
+.form-box{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+     box-shadow: 5px 5px 5px 3px rgb(184, 179, 179);
+}
+
+.form-box h2{
+    margin-bottom:15px;
+}
+
+form label{
+    display:block;
+    margin-top:10px;
+    margin-bottom:5px;
+}
+
+form input, form textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+button{
+    padding: 10px 20px;
+    border: none;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    background: #3e5f98;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+
+button:hover{
+    background:#1b2e80;
+}

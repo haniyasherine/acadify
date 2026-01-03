@@ -1,0 +1,60 @@
+   <!DOCTYPE html>
+   <html lang="en">
+   <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../styles/profile.css" rel="stylesheet">
+   </head>
+   <body>
+    <header class="header">
+  <img src="../images/logo.png" class="logo">
+  <nav>
+   <a onclick="window.location.href='../front.html'" href="#">Home</a>
+    <a onclick="window.location.href='../about.html'"  href="#">About</a>
+    <a onclick="window.location.href='../teacher_portal/profile.html'"  href="#">Profile</a>
+  </nav>
+</header>
+<span onclick="window.location.href='../teacher_portal/subject.html'">⇐ </span>
+<div class="container">
+
+    <img id="profilePic"
+         src="https://cdn-icons-png.flaticon.com/512/149/149071.png"
+         class="profile-img">
+
+    <div class="name" id="nameText">Your Name</div>
+    <div class="role">Teacher</div>
+
+    <div class="info-box">
+        <p id="emailText"><strong>Email:</strong></p>
+        <p id="employeeIdText"><strong>Employee ID:</strong></p>
+        <p id="subjectText"><strong>Subject:</strong></p>
+    </div>
+
+    <button class="edit-btn" onclick="openModal()">Edit Profile</button>
+
+</div>
+
+
+<div class="modal" id="editModal">
+    <div class="modal-content">
+
+        <h2>Edit Profile</h2>
+
+        <input type="file" id="imageUpload" accept="image/*">
+        <img id="previewImage" class="profile-preview">
+
+        <input type="text" id="nameInput" placeholder="Enter Name">
+        <input type="email" id="emailInput" placeholder="Enter Email">
+        <input type="text" id="employeeIdInput" placeholder="Enter Employee ID">
+        <input type="text" id="subjectInput" placeholder="Enter Subject">
+
+        <button class="save-btn" onclick="saveProfile()">Save</button>
+        <button class="close-btn" onclick="closeModal()">Cancel</button>
+
+    </div>
+</div>
+<script src="../script/t-profile.js"></script>
+
+</body>
+</html>

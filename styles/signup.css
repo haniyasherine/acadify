@@ -1,0 +1,108 @@
+body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #e9efff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+         .card-v1 {
+         width: 50px;
+  height: 50px;
+  background-color:#3e5f98; 
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+      .bottom-white {
+  flex: 1;
+  background-color: white; 
+  border-top-left-radius: 90px; 
+}
+
+        .login-box {
+            width: 450px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease;;
+        }
+        .top-shape{
+            width: 100%;
+            height: 130px;
+            background: #3e5f98;
+            border-bottom-right-radius: 40px;
+            border-bottom-left-radius: 0;
+            position: relative;
+            left: 0;
+
+        }
+        .container{
+            width: 85%;
+            margin: 30px auto 0;
+            text-align: center;
+    
+        }
+        .top-btns{
+            display:flex ;
+            justify-content: center;
+            border: 2px solid #808080;
+            border-radius: 40px;
+            overflow: hidden;
+            height: 45px;
+            background: #3e5f98;
+            margin-bottom: 35px;
+            margin-top: -30px;
+            cursor: pointer;
+
+        }
+        .top-btns button{
+            flex: 1;
+            border: none;
+            background: #3e5f98;
+            font-size: 16px;
+            font-weight: bold;
+            color: #ffffff;
+            cursor: pointer;
+        }
+        .top-btns .login{
+            background:#ffffff;
+            color: #808080;
+            border-radius: 50px;
+            cursor: pointer;
+        }
+        .input-box{
+            width: 95%;
+            border: 2px solid #808080;
+            border-radius: 40px;
+            height: 45px;
+            margin-bottom: 25px;
+            font-size: 16px;
+            font-weight: bold;
+            padding-left: 20px;
+
+        }
+        .signup-btn{
+            width: 60%;
+            padding: 14px;
+            margin-top: 0px;
+            background: #3e5f98;
+            color: white;
+            border: none;
+            border-radius: 20px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+ 
+.footer-text {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    text-align: center;
+    font-size: 11px;
+    color: #000000;
+}
+
+
